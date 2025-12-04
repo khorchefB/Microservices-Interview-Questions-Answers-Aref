@@ -1,9 +1,6 @@
-
-using System;
-
-namespace CouplingRefactorExercise
+namespace CouplingRefactorExercise.DataBase
 {
-    public class Database
+    public class DatabaseService : IDatabaseService
     {
         public void InsertCustomer(Customer customer)
         {

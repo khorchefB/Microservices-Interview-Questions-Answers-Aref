@@ -1,9 +1,6 @@
-
-using System;
-
-namespace CouplingRefactorExercise
+namespace CouplingRefactorExercise.Notification
 {
-    public class NotificationService
+    public class NotificationService : INotificationService
     {
         public void SendNotification(Customer customer)
         {
